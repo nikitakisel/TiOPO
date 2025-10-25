@@ -1,0 +1,6 @@
+    # .slather.yml (HTML отчет)
+    xcodeproj: TiOPO_LW3.xcodeproj
+    scheme: TiOPO_LW3
+    output_directory: coverage
+    coverage_service: html
+        

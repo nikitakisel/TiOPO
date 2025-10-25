@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3E1650182E97E08100E5565C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E164FFE2E97E07F00E5565C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E1650052E97E07F00E5565C;
+			remoteInfo = TiOPO_LW6;
+		};
+		3E1650222E97E08100E5565C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E164FFE2E97E07F00E5565C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E1650052E97E07F00E5565C;
+			remoteInfo = TiOPO_LW6;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3E1650062E97E07F00E5565C /* TiOPO_LW6.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TiOPO_LW6.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E1650172E97E08100E5565C /* TiOPO_LW6Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TiOPO_LW6Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E1650212E97E08100E5565C /* TiOPO_LW6UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TiOPO_LW6UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3E1650082E97E07F00E5565C /* TiOPO_LW6 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TiOPO_LW6;
+			sourceTree = "<group>";
+		};
+		3E16501A2E97E08100E5565C /* TiOPO_LW6Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TiOPO_LW6Tests;
+			sourceTree = "<group>";
+		};
+		3E1650242E97E08100E5565C /* TiOPO_LW6UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TiOPO_LW6UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E1650032E97E07F00E5565C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E1650142E97E08100E5565C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E16501E2E97E08100E5565C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3E164FFD2E97E07F00E5565C = {
+			isa = PBXGroup;
+			children = (
+				3E1650082E97E07F00E5565C /* TiOPO_LW6 */,
+				3E16501A2E97E08100E5565C /* TiOPO_LW6Tests */,
+				3E1650242E97E08100E5565C /* TiOPO_LW6UITests */,
+				3E1650072E97E07F00E5565C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3E1650072E97E07F00E5565C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3E1650062E97E07F00E5565C /* TiOPO_LW6.app */,
+				3E1650172E97E08100E5565C /* TiOPO_LW6Tests.xctest */,
+				3E1650212E97E08100E5565C /* TiOPO_LW6UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3E1650052E97E07F00E5565C /* TiOPO_LW6 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E16502B2E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6" */;
+			buildPhases = (
+				3E1650022E97E07F00E5565C /* Sources */,
+				3E1650032E97E07F00E5565C /* Frameworks */,
+				3E1650042E97E07F00E5565C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3E1650082E97E07F00E5565C /* TiOPO_LW6 */,
+			);
+			name = TiOPO_LW6;
+			packageProductDependencies = (
+			);
+			productName = TiOPO_LW6;
+			productReference = 3E1650062E97E07F00E5565C /* TiOPO_LW6.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3E1650162E97E08100E5565C /* TiOPO_LW6Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E16502E2E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6Tests" */;
+			buildPhases = (
+				3E1650132E97E08100E5565C /* Sources */,
+				3E1650142E97E08100E5565C /* Frameworks */,
+				3E1650152E97E08100E5565C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E1650192E97E08100E5565C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3E16501A2E97E08100E5565C /* TiOPO_LW6Tests */,
+			);
+			name = TiOPO_LW6Tests;
+			packageProductDependencies = (
+			);
+			productName = TiOPO_LW6Tests;
+			productReference = 3E1650172E97E08100E5565C /* TiOPO_LW6Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3E1650202E97E08100E5565C /* TiOPO_LW6UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E1650312E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6UITests" */;
+			buildPhases = (
+				3E16501D2E97E08100E5565C /* Sources */,
+				3E16501E2E97E08100E5565C /* Frameworks */,
+				3E16501F2E97E08100E5565C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E1650232E97E08100E5565C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3E1650242E97E08100E5565C /* TiOPO_LW6UITests */,
+			);
+			name = TiOPO_LW6UITests;
+			packageProductDependencies = (
+			);
+			productName = TiOPO_LW6UITests;
+			productReference = 3E1650212E97E08100E5565C /* TiOPO_LW6UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3E164FFE2E97E07F00E5565C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3E1650052E97E07F00E5565C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					3E1650162E97E08100E5565C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 3E1650052E97E07F00E5565C;
+					};
+					3E1650202E97E08100E5565C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 3E1650052E97E07F00E5565C;
+					};
+				};
+			};
+			buildConfigurationList = 3E1650012E97E07F00E5565C /* Build configuration list for PBXProject "TiOPO_LW6" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3E164FFD2E97E07F00E5565C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3E1650072E97E07F00E5565C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3E1650052E97E07F00E5565C /* TiOPO_LW6 */,
+				3E1650162E97E08100E5565C /* TiOPO_LW6Tests */,
+				3E1650202E97E08100E5565C /* TiOPO_LW6UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3E1650042E97E07F00E5565C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E1650152E97E08100E5565C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E16501F2E97E08100E5565C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3E1650022E97E07F00E5565C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E1650132E97E08100E5565C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E16501D2E97E08100E5565C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3E1650192E97E08100E5565C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E1650052E97E07F00E5565C /* TiOPO_LW6 */;
+			targetProxy = 3E1650182E97E08100E5565C /* PBXContainerItemProxy */;
+		};
+		3E1650232E97E08100E5565C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E1650052E97E07F00E5565C /* TiOPO_LW6 */;
+			targetProxy = 3E1650222E97E08100E5565C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3E1650292E97E08100E5565C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3E16502A2E97E08100E5565C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		3E16502C2E97E08100E5565C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TiOPO_LW6/TiOPO_LW6.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3E16502D2E97E08100E5565C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TiOPO_LW6/TiOPO_LW6.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3E16502F2E97E08100E5565C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TiOPO_LW6.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TiOPO_LW6";
+			};
+			name = Debug;
+		};
+		3E1650302E97E08100E5565C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TiOPO_LW6.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TiOPO_LW6";
+			};
+			name = Release;
+		};
+		3E1650322E97E08100E5565C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TiOPO_LW6;
+			};
+			name = Debug;
+		};
+		3E1650332E97E08100E5565C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4TN4A2RVHH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nikitakiselev.TiOPO-LW6UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TiOPO_LW6;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E1650012E97E07F00E5565C /* Build configuration list for PBXProject "TiOPO_LW6" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E1650292E97E08100E5565C /* Debug */,
+				3E16502A2E97E08100E5565C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E16502B2E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E16502C2E97E08100E5565C /* Debug */,
+				3E16502D2E97E08100E5565C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E16502E2E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E16502F2E97E08100E5565C /* Debug */,
+				3E1650302E97E08100E5565C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E1650312E97E08100E5565C /* Build configuration list for PBXNativeTarget "TiOPO_LW6UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E1650322E97E08100E5565C /* Debug */,
+				3E1650332E97E08100E5565C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3E164FFE2E97E07F00E5565C /* Project object */;
+}
